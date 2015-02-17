@@ -22,7 +22,7 @@ Note that there is no need for using the callback only on asynchronous examples.
 
 If the return value is a string, the example will be assumed to have failed, and the string will be used as the message of the `AssertionError`.
 
-This is more effective when combined with an assertion on the same line. The resulting expression is quite easy to follow and the error logged by the reporter will have meaning
+This is more effective when combined with an assertion on the same line. The resulting expression is quite easy to follow and the error logged by the reporter will have meaning.
 
 ```javascript
 example("2 + 2 should be 3", function () {
