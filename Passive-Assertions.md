@@ -30,7 +30,7 @@ example("2 + 2 should be 3", function () {
 });
 
 example("2 + 2 should be 3", function (check) {
-  check( 2 + 2 === 3 || "The result of the sum was unexpected" )
+  check( 2 + 2 === 3 || "The result of the sum was unexpected" );
 });
 ```
 
@@ -40,10 +40,12 @@ For extra clarity, you may return an Error of your own making instead of just a 
 
 ```javascript
 example("2 + 2 should be 3", function () {
-  return 2 + 2 === 3 || new ImpossibleExpectationsError("The result of the sum was unexpected");
+  return 2 + 2 === 3 || 
+         new ImpossibleExpectationsError("The result of the sum was unexpected");
 });
 
 example("2 + 2 should be 3", function (check) {
-  check( 2 + 2 === 3 || new ImpossibleExpectationsError("The result of the sum was unexpected") );
+  check( 2 + 2 === 3 || 
+         new ImpossibleExpectationsError("The result of the sum was unexpected") );
 });
 ```
